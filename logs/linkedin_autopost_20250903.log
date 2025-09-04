@@ -1,0 +1,1396 @@
+2025-09-03 03:41:04,349 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:41:04,350 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:41:04,350 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,351 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:41:04,351 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:41:04,352 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,352 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:41:04,353 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,353 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:41:04,354 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,355 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:41:04,412 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:41:04,412 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:41:04,412 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,413 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:41:04,413 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:41:04,414 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,414 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:41:04,415 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,416 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:41:04,416 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:41:04,417 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:42:05,672 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:42:05,672 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:42:05,673 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:42:05,673 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:42:05,674 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:42:05,674 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:42:05,675 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:42:05,676 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:42:05,676 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:42:05,677 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:42:05,677 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:43:06,932 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:43:06,932 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:43:06,933 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:43:06,933 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:43:06,934 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:43:06,934 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:43:06,935 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:43:06,935 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:43:06,936 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:43:06,936 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:43:06,937 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:44:08,140 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:44:08,141 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:44:08,142 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:44:08,142 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:44:08,143 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:44:08,146 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:44:08,147 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:44:08,147 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:44:08,148 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:44:08,149 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:44:08,149 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:44:54,125 - app.services.content_processor - INFO - discover_and_process_content:19 - Starting content discovery and processing
+2025-09-03 03:44:55,263 - prawcore - DEBUG - _log_request:113 - Fetching: GET https://oauth.reddit.com/r/MachineLearning/hot at 1756871095.263323
+2025-09-03 03:44:55,263 - prawcore - DEBUG - _log_request:114 - Data: None
+2025-09-03 03:44:55,264 - prawcore - DEBUG - _log_request:115 - Params: {'limit': 20, 'raw_json': 1}
+2025-09-03 03:44:57,062 - prawcore - DEBUG - _make_request:198 - Response: 200 (21540 bytes) (rst-303:rem-999.0:used-1 ratelimit) at 1756871097.062682
+2025-09-03 03:44:57,066 - prawcore - DEBUG - _log_request:113 - Fetching: GET https://oauth.reddit.com/r/artificial/hot at 1756871097.0660677
+2025-09-03 03:44:57,066 - prawcore - DEBUG - _log_request:114 - Data: None
+2025-09-03 03:44:57,067 - prawcore - DEBUG - _log_request:115 - Params: {'limit': 20, 'raw_json': 1}
+2025-09-03 03:44:57,834 - prawcore - DEBUG - _make_request:198 - Response: 200 (24632 bytes) (rst-302:rem-998.0:used-2 ratelimit) at 1756871097.834624
+2025-09-03 03:44:57,837 - prawcore - DEBUG - _log_request:113 - Fetching: GET https://oauth.reddit.com/r/OpenAI/hot at 1756871097.8370273
+2025-09-03 03:44:57,837 - prawcore - DEBUG - _log_request:114 - Data: None
+2025-09-03 03:44:57,839 - prawcore - DEBUG - _log_request:115 - Params: {'limit': 20, 'raw_json': 1}
+2025-09-03 03:44:58,528 - prawcore - DEBUG - _make_request:198 - Response: 200 (17597 bytes) (rst-302:rem-997.0:used-3 ratelimit) at 1756871098.5281699
+2025-09-03 03:44:58,533 - prawcore - DEBUG - _log_request:113 - Fetching: GET https://oauth.reddit.com/r/ChatGPT/hot at 1756871098.5334837
+2025-09-03 03:44:58,534 - prawcore - DEBUG - _log_request:114 - Data: None
+2025-09-03 03:44:58,534 - prawcore - DEBUG - _log_request:115 - Params: {'limit': 20, 'raw_json': 1}
+2025-09-03 03:44:59,238 - prawcore - DEBUG - _make_request:198 - Response: 200 (19223 bytes) (rst-301:rem-996.0:used-4 ratelimit) at 1756871099.2385015
+2025-09-03 03:44:59,240 - prawcore - DEBUG - _log_request:113 - Fetching: GET https://oauth.reddit.com/r/LocalLLaMA/hot at 1756871099.240839
+2025-09-03 03:44:59,241 - prawcore - DEBUG - _log_request:114 - Data: None
+2025-09-03 03:44:59,241 - prawcore - DEBUG - _log_request:115 - Params: {'limit': 20, 'raw_json': 1}
+2025-09-03 03:45:00,114 - prawcore - DEBUG - _make_request:198 - Response: 200 (39066 bytes) (rst-300:rem-995.0:used-5 ratelimit) at 1756871100.114105
+2025-09-03 03:45:00,118 - app.services.content_processor - INFO - _discover_articles:54 - Discovered 41 unique articles from 43 total
+2025-09-03 03:45:00,128 - app.services.content_processor - INFO - _filter_existing_articles:69 - Filtered to 41 new articles (removed 0 duplicates)
+2025-09-03 03:45:10,372 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:45:10,373 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:45:10,374 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:45:10,374 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:45:10,375 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:45:10,375 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:45:10,376 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:45:10,377 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:45:10,377 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:45:10,378 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:45:10,379 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:46:00,637 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:46:00,638 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: ChatGPT: Everything you need to know about the AI chatbot
+2025-09-03 03:46:01,550 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 03:46:12,773 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:46:12,774 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:46:12,774 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:46:12,775 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:46:12,775 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:46:12,775 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:46:12,775 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:46:12,776 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:46:12,776 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:46:12,777 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:46:12,777 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:46:51,102 - app.services.content_processor - INFO - _process_single_article:111 - Successfully processed article: [D] OpenReview website is down!
+2025-09-03 03:46:51,926 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 03:47:15,477 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:47:15,479 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:47:15,480 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:47:15,480 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:47:15,481 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:47:15,481 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:47:15,482 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:47:15,483 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:47:15,484 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:47:15,485 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:47:15,486 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:47:51,796 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:47:51,797 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: [D] Proposal: Multi-year submission ban for irresponsible reviewers — feedback wanted
+2025-09-03 03:47:52,599 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 03:47:52,602 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 03:47:52,604 - bs4.dammit - WARNING - __init__:615 - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-09-03 03:48:18,466 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:48:18,467 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:48:18,468 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:48:18,468 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:48:18,468 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:48:18,469 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:48:18,469 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:48:18,470 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:48:18,470 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:48:18,471 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:48:18,471 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:48:52,435 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:48:52,435 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: [D] Huawei’s 96GB GPU under $2k – what does this mean for inference?
+2025-09-03 03:48:55,289 - charset_normalizer - DEBUG - from_bytes:530 - Encoding detection: Found cp775 as plausible (best-candidate) for content. With 36 alternatives.
+2025-09-03 03:49:21,408 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:49:21,410 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:49:21,410 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:49:21,411 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:49:21,412 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:49:21,412 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:49:21,413 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:49:21,414 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:49:21,415 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:49:21,416 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:49:21,416 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:49:55,184 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:49:55,186 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: Trump calls video of bag being thrown from White House an ‘AI-generated’ fake.  President Donald Trump dismissed a viral video of what appears to be a black bag being tossed out of a White House as an AI-generated fake, adding that it’s “a little bit scary” how realistic such videos can be.
+2025-09-03 03:50:27,874 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:50:53,790 - app.services.content_processor - INFO - _process_single_article:111 - Successfully processed article: Anthropic is now valued at $183 billion
+2025-09-03 03:50:55,267 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:50:55,507 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:50:55,509 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:50:55,510 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:50:55,511 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:50:55,511 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:50:55,512 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:50:55,513 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:50:55,513 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:50:55,514 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:03,299 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:03,299 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:03,300 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:03,301 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:03,302 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:03,302 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:03,304 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:03,304 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:03,305 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:03,305 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:03,308 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:03,642 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 03:51:05,776 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:05,777 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:05,777 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:05,779 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:05,783 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:05,785 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:05,786 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:05,789 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:05,789 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:05,790 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:05,791 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:08,486 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:08,487 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:08,487 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:08,488 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:08,489 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:08,489 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:08,489 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:08,490 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:08,491 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:08,492 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:08,492 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:12,146 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:12,147 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:12,147 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:12,148 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:12,149 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:12,150 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:12,150 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:12,151 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:12,152 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:12,152 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:12,153 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:16,666 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:16,667 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:16,667 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:16,668 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:16,669 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:16,670 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:16,671 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:16,671 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:16,672 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:16,673 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:16,674 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:22,769 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:22,769 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:22,770 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:22,771 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:22,771 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:22,772 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:22,773 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:22,774 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:22,775 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:22,776 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:22,776 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:31,777 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:31,778 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:31,778 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:31,779 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:31,785 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:31,786 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:31,786 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:31,787 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:31,788 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:31,788 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:31,789 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:51:48,529 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:51:48,530 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:51:48,531 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:51:48,531 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:51:48,532 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:51:48,532 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:51:48,533 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:51:48,534 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:51:48,535 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:51:48,535 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:51:48,536 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:52:03,507 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:52:12,100 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: South Park on AI sycophancy
+2025-09-03 03:52:18,775 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:52:18,776 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:52:18,777 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:52:18,778 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:52:18,779 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:52:18,780 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:52:18,781 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:52:18,782 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:52:18,782 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:52:18,784 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:52:18,785 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:53:11,097 - app.services.content_processor - INFO - _process_single_article:111 - Successfully processed article: ChatGPT accused of encouraging man's delusions to kill mother in 'first documented AI murder'
+2025-09-03 03:53:12,068 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:53:12,069 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:53:12,069 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:53:12,069 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:53:12,070 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:53:12,070 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:53:12,071 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:53:12,071 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:53:12,072 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:53:12,072 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:53:12,073 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:53:12,837 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 03:54:07,171 - app.services.content_processor - INFO - _process_single_article:111 - Successfully processed article: Geoffrey Hinton says AIs are becoming superhuman at manipulation: "If you take an AI and a person and get them to manipulate someone, they're comparable. But if they can both see that person's Facebook page, the AI is actually better at manipulating the person."
+2025-09-03 03:54:08,820 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 03:54:14,366 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:54:14,367 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:54:14,368 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:54:14,369 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:54:14,370 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:54:14,371 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:54:14,372 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:54:14,373 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:54:14,374 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:54:14,375 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:54:14,376 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:55:05,402 - app.services.content_processor - INFO - _process_single_article:111 - Successfully processed article: 1GIRL QWEN-IMAGE model released
+2025-09-03 03:55:07,413 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 03:55:17,007 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:55:17,008 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:55:17,009 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:55:17,010 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:55:17,011 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:55:17,011 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:55:17,012 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:55:17,013 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:55:17,014 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:55:17,015 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:55:17,016 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:56:07,225 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:56:07,226 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: OpenAI is keeping temporary chats, voice dictation, and deleted chats PERMANENTLY on their servers
+2025-09-03 03:56:18,486 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:56:18,486 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:56:18,487 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:56:18,487 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:56:18,488 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:56:18,488 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:56:18,489 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:56:18,489 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:56:18,490 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:56:18,490 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:56:18,490 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:56:27,262 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 03:56:27,270 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 03:56:27,273 - bs4.dammit - WARNING - __init__:615 - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-09-03 03:57:21,191 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:57:21,192 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:57:21,193 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:57:21,193 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:57:21,194 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:57:21,195 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:57:21,196 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:57:21,197 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:57:21,197 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:57:21,199 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:57:21,200 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:57:27,114 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:57:27,121 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: Kids don’t need parental controls, they need parental care.
+2025-09-03 03:57:46,425 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 03:57:46,445 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 03:57:46,454 - bs4.dammit - WARNING - __init__:615 - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-09-03 03:58:23,868 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:58:23,869 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:58:23,870 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:58:23,871 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:58:23,873 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:58:23,874 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:58:23,877 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:58:23,878 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:58:23,879 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:58:23,881 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:58:23,882 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 03:58:46,524 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 03:58:46,525 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: Found this puzzle on a billboard in SF. I tried feeding it into ChatGPT and it wasn’t able to solve it… any ideas?
+2025-09-03 03:59:02,756 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 03:59:26,896 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 03:59:26,897 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 03:59:26,898 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 03:59:26,899 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 03:59:26,900 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 03:59:26,900 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 03:59:26,901 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 03:59:26,902 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 03:59:26,903 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 03:59:26,904 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 03:59:26,904 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 04:00:02,624 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 04:00:02,626 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: ChatGPT vs. the Shoe Conundrum
+2025-09-03 04:00:05,231 - charset_normalizer - DEBUG - from_bytes:462 - Encoding detection: utf_8 is most likely the one.
+2025-09-03 04:00:29,913 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 04:00:29,914 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 04:00:29,914 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 04:00:29,916 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 04:00:29,917 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 04:00:29,918 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 04:00:29,918 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 04:00:29,919 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 04:00:29,920 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 04:00:29,921 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 04:00:29,921 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 04:01:04,798 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 04:01:04,800 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: Invisible AI to Cheat On Everything - where's the line?
+2025-09-03 04:01:05,863 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 04:01:05,874 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 04:01:05,880 - bs4.dammit - WARNING - __init__:615 - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-09-03 04:01:32,860 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 04:01:32,864 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 04:01:32,865 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 04:01:32,866 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 04:01:32,868 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 04:01:32,869 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 04:01:32,870 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 04:01:32,873 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 04:01:32,874 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 04:01:32,875 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 04:01:32,879 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
+2025-09-03 04:02:05,813 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: HTTPConnectionPool(host='ollama', port=11434): Read timed out. (read timeout=60)
+2025-09-03 04:02:05,814 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: Do users ever use your AI in completely unexpected ways?
+2025-09-03 04:02:25,958 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 04:02:26,002 - charset_normalizer - DEBUG - from_bytes:536 - Encoding detection: Unable to determine any suitable charset.
+2025-09-03 04:02:26,021 - bs4.dammit - WARNING - __init__:615 - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2025-09-03 04:02:36,138 - app.services.llm_service - ERROR - generate_linkedin_post:45 - Error generating LinkedIn post: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-09-03 04:02:36,145 - app.services.content_processor - ERROR - _process_single_article:93 - Failed to generate post for article: Updated Artificial Analysis Intelligence Index: GPT-5 is leading
+2025-09-03 04:02:36,237 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xmap(task, it):
+    return 1
+
+2025-09-03 04:02:36,237 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def backend_cleanup():
+    return 1
+
+2025-09-03 04:02:36,239 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chain(*args, **kwargs):
+    return 1
+
+2025-09-03 04:02:36,239 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def schedule_approved_posts_task(self):
+    return 1
+
+2025-09-03 04:02:36,240 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def xstarmap(task, it):
+    return 1
+
+2025-09-03 04:02:36,242 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def accumulate(self, *args, **kwargs):
+    return 1
+
+2025-09-03 04:02:36,242 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def test_linkedin_connection_task(self):
+    return 1
+
+2025-09-03 04:02:36,243 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chord(self, header, body, partial_args=0, interval=1, countdown=2, max_retries=3, eager=4, **kwargs):
+    return 1
+
+2025-09-03 04:02:36,244 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def chunks(task, it, n):
+    return 1
+
+2025-09-03 04:02:36,245 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def unlock_chord(self, group_id, callback, interval=0, max_retries=1, result=2, Result=3, GroupResult=4, result_from_tuple=5, **kwargs):
+    return 1
+
+2025-09-03 04:02:36,245 - celery.utils.functional - DEBUG - head_from_fun:335 - 
+def group(self, tasks, result, group_id, partial_args, add_to_parent=0):
+    return 1
+
